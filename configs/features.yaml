@@ -1,0 +1,37 @@
+numerical_features:
+  - Age
+  - Sickness_Duration_Months
+  - RBC_Count
+  - Hemoglobin
+  - Hematocrit
+  - MCV
+  - MCH
+  - MCHC
+  - RDW
+  - Reticulocyte_Count
+  - WBC_Count
+  - Neutrophils
+  - Lymphocytes
+  - Monocytes
+  - Eosinophils
+  - Basophils
+  - PLT_Count
+  - MPV
+  - Esbach
+  - MBL_Level
+  - ESR
+  - C3
+  - C4
+  - CRP
+categorical_or_binary_features:
+  - Gender
+  - ANA
+  - Anti-dsDNA
+  - Anti-Sm
+  - Rheumatoid_factor
+  - ACPA
+  - Anti-TPO
+  - Anti-Tg
+  - Anti-SMA
+  - Fatigue_or_chronic_tiredness
+  - Joint_pain
